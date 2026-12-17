@@ -2,7 +2,7 @@
 from pathlib import Path
 from promptopt.analysis import table
 from promptopt.data.tasks import load
-from promptopt.evaluation.evaluator import metrics
+from promptopt.evaluation.evaluator import evaluate, metrics
 from promptopt.evaluation.statistics import contrast
 from promptopt.io import dump, digest, read, rows, write_rows
 from promptopt.models.local import LocalQwen, PARAMETERS, models
@@ -24,7 +24,7 @@ def transfer(out: Path, weights: Path, resume: bool):
     if marker.exists():
         if not resume or read(marker) != manifest:
             raise FileExistsError("Use --resume only with identical conditions")
-        if (dest / "summary.json").exists():
+        if (dest / "complete.json").exists():
             return summarize(out)
     dump(marker, manifest)
     backend = LocalQwen("q3", weights, cfg["threads"])
