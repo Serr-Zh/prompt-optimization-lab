@@ -127,5 +127,6 @@ class Reflective(Search):
 
 
 def methods():
+    from promptopt.optimizers.halving import Halving
     return {"baseline": Baseline(), "rewrite": Rewrite(), "random": Search(),
-            "reflective": Reflective()}
+            "reflective": Reflective(), "halving": Halving()}
