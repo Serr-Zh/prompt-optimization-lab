@@ -8,7 +8,7 @@
 | [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B), [2B](https://huggingface.co/Qwen/Qwen3.5-2B) | Apache-2.0 | Возможное продолжение. В выбранных официальных карточках не готовый GGUF, иная архитектура. Исключаем конвертацию и сторонние кванты как переменные |
 | [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B-GGUF) | Apache-2.0 | В пилоте, официальный Q8_0. Для коротких ответов отключаем режим рассуждения через шаблон |
 | [Qwen2.5 0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF), [1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) | Apache-2.0 | В пилоте, одинаковая серия Instruct и официальные Q4_K_M: контроль масштаба, меньшая модель – дешёвая страховка |
-| [Gemma 3 1B](https://huggingface.co/google/gemma-3-1b-it), [Llama 3.2 1B](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) | Gemma; Llama 3.2 | Могут подойти по размеру, но действуют отдельные условия доступа; не принимаем их от имени пользователя |
+| [Gemma 3 1B](https://huggingface.co/google/gemma-3-1b-it), [Llama 3.2 1B](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) | Gemma; Llama 3.2 | Подходят по размеру, но для весов действуют отдельные условия доступа. Эти модели не загружались |
 | [Ministral 3 3B](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512), [Phi-4-mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) | Apache-2.0; MIT | Более крупные кандидаты. Не тратим CPU-бюджет на новый формат до измерений малых моделей |
 | [SmolLM2 360M](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF) | Apache-2.0 | Лёгкий резерв, ниже целевого диапазона |
 
