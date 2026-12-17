@@ -1,0 +1,44 @@
+{
+  "scores": [
+    {
+      "method": "baseline",
+      "n": 84,
+      "successes": 14,
+      "tsr": 0.16666666666666666,
+      "ila": 0.5119047619047619,
+      "calls": 84,
+      "target": 84,
+      "optimizer": 0,
+      "input": 5269,
+      "output": 673,
+      "seconds": 50.05880636300003,
+      "physical_calls": 84,
+      "technical_failures": 0
+    },
+    {
+      "method": "reflective",
+      "n": 84,
+      "successes": 12,
+      "tsr": 0.14285714285714285,
+      "ila": 0.48809523809523814,
+      "calls": 84,
+      "target": 84,
+      "optimizer": 0,
+      "input": 5185,
+      "output": 716,
+      "seconds": 56.7408417360009,
+      "physical_calls": 84,
+      "technical_failures": 0
+    }
+  ],
+  "comparison": {
+    "delta": -0.023809523809523808,
+    "task_lo": -0.07142857142857142,
+    "task_hi": 0.023809523809523808,
+    "block_lo": -0.08333333333333333,
+    "block_hi": 0.023809523809523808,
+    "blocks": 7,
+    "improved": 1,
+    "regressed": 3
+  }
+}
