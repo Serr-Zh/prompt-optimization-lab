@@ -1,0 +1,72 @@
+{
+  "model": "q25",
+  "manifest": {
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "quant": "Q4_K_M"
+  },
+  "settings": {
+    "target": {
+      "max_tokens": 40,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0
+    },
+    "optimizer": {
+      "max_tokens": 80,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "top_k": 40,
+      "min_p": 0.0
+    }
+  },
+  "threads": 6,
+  "warmup_excluded": {
+    "answer": "OK.",
+    "input_tokens": 30,
+    "output_tokens": 2,
+    "seconds": 0.433301350000022,
+    "finish": "stop",
+    "error": null
+  },
+  "baseline": {
+    "n": 12,
+    "successes": 1,
+    "tsr": 0.08333333333333333,
+    "ila": 0.4722222222222222,
+    "errors": {
+      "format": 10,
+      "case": 4,
+      "sequence": 5
+    },
+    "failures": 0,
+    "elapsed_seconds": 10.081585225000083,
+    "seconds_per_task": 0.8401321020833402,
+    "output_tokens_per_second": 10.0182657534395,
+    "truncated": 0
+  },
+  "candidate": "Translate instructions to meet user needs precisely.",
+  "candidate_status": "valid",
+  "optimizer_seconds": 1.3024889300000382,
+  "rewrite": {
+    "n": 12,
+    "successes": 3,
+    "tsr": 0.25,
+    "ila": 0.6388888888888888,
+    "errors": {
+      "format": 8,
+      "case": 3,
+      "sequence": 2
+    },
+    "failures": 0,
+    "elapsed_seconds": 8.07267519699991,
+    "seconds_per_task": 0.6727229330833259,
+    "output_tokens_per_second": 10.281597856290034,
+    "truncated": 0
+  },
+  "max_rss_mib": 1851.58203125
+}

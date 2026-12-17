@@ -1,0 +1,56 @@
+{
+  "model": "q3",
+  "manifest": {
+    "repo": "Qwen/Qwen3-0.6B-GGUF",
+    "revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+    "file": "Qwen3-0.6B-Q8_0.gguf",
+    "bytes": 639446688,
+    "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+    "quant": "Q8_0"
+  },
+  "settings": {
+    "target": {
+      "max_tokens": 40,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0
+    },
+    "optimizer": {
+      "max_tokens": 80,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "top_k": 40,
+      "min_p": 0.0
+    }
+  },
+  "threads": 6,
+  "warmup_excluded": {
+    "answer": "OK.",
+    "input_tokens": 34,
+    "output_tokens": 2,
+    "seconds": 0.3555871119999665,
+    "finish": "stop",
+    "error": null
+  },
+  "baseline": {
+    "n": 12,
+    "successes": 2,
+    "tsr": 0.16666666666666666,
+    "ila": 0.5277777777777778,
+    "errors": {
+      "format": 8,
+      "sequence": 7,
+      "case": 2
+    },
+    "failures": 0,
+    "elapsed_seconds": 6.760787579000066,
+    "seconds_per_task": 0.5633989649166722,
+    "output_tokens_per_second": 13.6078820588543,
+    "truncated": 0
+  },
+  "candidate": "You are a helpful assistant. Follow the user's instructions carefully.",
+  "candidate_status": "duplicate",
+  "optimizer_seconds": 1.1698585230000162,
+  "max_rss_mib": 854.90234375
+}

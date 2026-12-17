@@ -1,0 +1,72 @@
+{
+  "model": "q25-small",
+  "manifest": {
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "quant": "Q4_K_M"
+  },
+  "settings": {
+    "target": {
+      "max_tokens": 40,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0
+    },
+    "optimizer": {
+      "max_tokens": 80,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "top_k": 40,
+      "min_p": 0.0
+    }
+  },
+  "threads": 6,
+  "warmup_excluded": {
+    "answer": "OK",
+    "input_tokens": 30,
+    "output_tokens": 1,
+    "seconds": 0.2171557210000401,
+    "finish": "stop",
+    "error": null
+  },
+  "baseline": {
+    "n": 12,
+    "successes": 0,
+    "tsr": 0.0,
+    "ila": 0.41666666666666663,
+    "errors": {
+      "format": 12,
+      "case": 5,
+      "sequence": 4
+    },
+    "failures": 0,
+    "elapsed_seconds": 5.0089587169999845,
+    "seconds_per_task": 0.4174132264166654,
+    "output_tokens_per_second": 17.368879424925048,
+    "truncated": 0
+  },
+  "candidate": "Replace: \"You are a helpful assistant. Follow the user's instructions carefully.\" with \"Transform short lists of words into the requested format, case and order.",
+  "candidate_status": "valid",
+  "optimizer_seconds": 1.6085204729999987,
+  "rewrite": {
+    "n": 12,
+    "successes": 0,
+    "tsr": 0.0,
+    "ila": 0.38888888888888884,
+    "errors": {
+      "format": 12,
+      "case": 6,
+      "sequence": 4
+    },
+    "failures": 0,
+    "elapsed_seconds": 6.946793619000061,
+    "seconds_per_task": 0.5788994682500052,
+    "output_tokens_per_second": 11.372153015159165,
+    "truncated": 0
+  },
+  "max_rss_mib": 665.05859375
+}
