@@ -22,6 +22,12 @@
 
 [Разбор гипотез и ошибок](docs/results.md) · [Численные таблицы](results/metrics/tables.md) · [Исходные ответы](results/raw/) · [Тексты победителей](results/best_prompts/) · [Графики PNG и SVG](results/figures/)
 
+**Дополнительная проверка:** без нового поиска на Qwen3 0.6B исходная инструкция дала 14/84, а перенесённая Reflective – 12/84. [Отдельные результаты](results/transfer/summary.json), [фиксированный протокол](docs/transfer_protocol.md).
+
+## Для защиты
+
+[Редактируемые слайды с заметками](presentation/prompt-optimization-lab.pptx) · [PDF](presentation/prompt-optimization-lab.pdf) · [Речь и вопросы](presentation/defense_notes.md) · [Сверка с требованиями](docs/rubric.md)
+
 ## Устройство
 
 ```mermaid
@@ -38,6 +44,7 @@ flowchart LR
 * **Qwen2.5 1.5B Instruct Q4_K_M**, обе роли на CPU. В пилоте 1/12 до и 3/12 после перезаписи; это не итоговая оценка. Альтернативы и их показатели: [выбор модели](docs/model_selection.md), [окружение](docs/hardware_environment.md).
 * **Baseline** без оптимизации; **Rewrite** за один вызов; **Random** – четыре независимых кандидата; **Reflective** – четыре последовательных правки по ошибкам; **Halving** – парный контроль с ранним отсевом. Для трёх поисковых ветвей максимум 208 логических вызовов с отбором по Validation. [Протокол и гипотезы](docs/experiment_protocol.md).
 * [Математика](docs/problem_formulation.md) · [Научный обзор](docs/research_review.md) · [16 источников](docs/references.bib) · [Архитектура](docs/architecture.md).
+* Основные работы: [APE](https://arxiv.org/abs/2211.01910), [ProTeGi](https://aclanthology.org/2023.emnlp-main.494/), [GEPA](https://arxiv.org/abs/2507.19457), [BudgetAPO](https://arxiv.org/abs/2610.05671).
 
 ## Запуск с нуля
 
@@ -68,6 +75,8 @@ promptopt analyze
 promptopt figures
 ```
 
+Для отдельного переноса, уже после основной оценки: `promptopt download --model q3` и `promptopt transfer`. Для проверки включённых ответов без повторной генерации: `promptopt transfer --out results --resume`.
+
 `download` загружает открытый GGUF по ревизии и сверяет длину и SHA-256 по [манифесту](configs/models.json); повтор на готовом файле только проверяет его. Для полного пилота повторить `download` и `pilot` поочерёдно с `--model q25-small` и `--model q3`. Порядок исходного пилота: q25-small → q25 → q3. Веса в `weights/`, не в архиве. Сетевой доступ после загрузки не нужен.
 
 * `search` использует [конфигурацию](configs/main.json), пишет выбранные инструкции в `runs/local/best_prompts` и хешированный `frozen.json`. `test` требует сохранённую заморозку и отдельно запускает финальную диагностику и оценку; **не используйте Test для выбора**. Возобновление: `promptopt search --resume` или `promptopt test --resume`. Сохраните локальный `.state.sqlite`. Для нового опыта меняйте `--out runs/new` у всех соответствующих команд.
@@ -90,5 +99,3 @@ python scripts/check_notebooks.py
 ## Условия и авторство
 
 Собственный код, тексты и синтетические входы – [MIT](LICENSE). Веса Qwen – Apache-2.0 по карточкам издателя. Лицензия на исходники не заменяет условия чужих материалов, пакетов и весов. Проект подготовлен с существенным участием ИИ-ассистента: код, исследовательский цикл и документация. Коммиты не имитируют самостоятельную ручную работу студента.
-
-Промежуточный снимок v03: основной эксперимент и анализ завершены. Дополнительный перенос и материалы защиты будут в финальном архиве.
