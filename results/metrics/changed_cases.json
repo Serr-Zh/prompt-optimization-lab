@@ -1,0 +1,553 @@
+[
+  {
+    "method": "rewrite",
+    "id": "test-005",
+    "change": "fixed",
+    "family": "pipes",
+    "query": "Starting from bird, island, put the items in original order with uppercase. Limit your response to one line of words separated by | without spaces.",
+    "baseline": "Bird|Island",
+    "response": "BIRD|ISLAND",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": false
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "rewrite",
+    "id": "test-007",
+    "change": "lost",
+    "family": "csv",
+    "query": "Starting from turtle, ant, brook, put the items in reverse order with lowercase. Limit your response to one line of comma-separated words without spaces.",
+    "baseline": "brook,ant,turtle",
+    "response": "turtle, ant, brook",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": false,
+      "case": true
+    }
+  },
+  {
+    "method": "rewrite",
+    "id": "test-031",
+    "change": "lost",
+    "family": "csv",
+    "query": "For this sequence: arrow, butter, truck, use original order with lowercase. Output one line of comma-separated words without spaces only.",
+    "baseline": "arrow,butter,truck",
+    "response": "arrow, butter, truck",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "rewrite",
+    "id": "test-044",
+    "change": "fixed",
+    "family": "json",
+    "query": "Here are the source terms: amber, bronze, star. Set them in reverse order, using uppercase. I need just a valid JSON array of strings without a code block.",
+    "baseline": "```json\n[\n    \"STAR\",\n    \"BRONZE\",\n    \"AMBER\"\n]\n```",
+    "response": "[\"STAR\", \"BRONZE\", \"AMBER\"]",
+    "before": {
+      "format": false,
+      "sequence": false,
+      "case": false
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "rewrite",
+    "id": "test-052",
+    "change": "lost",
+    "family": "lines",
+    "query": "You receive lilac, whale, dolphin. Format them in lowercase and reverse order. Deliver only one word per line, without bullets or numbering.",
+    "baseline": "dolphin\nwhale\nlilac",
+    "response": "dolphin lilac whale",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": false,
+      "case": true
+    }
+  },
+  {
+    "method": "rewrite",
+    "id": "test-068",
+    "change": "fixed",
+    "family": "json",
+    "query": "Process these entries: chip, hill, amber. Use both original order and uppercase. The output should contain only a valid JSON array of strings without a code block.",
+    "baseline": "[\n  \"chip\",\n  \"hill\",\n  \"amber\"\n]",
+    "response": "[\n    \"CHIP\",\n    \"HILL\",\n    \"AMBER\"\n]",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": false
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "rewrite",
+    "id": "test-080",
+    "change": "fixed",
+    "family": "json",
+    "query": "Use the following words: shark, dolphin. Write the result in reverse order and lowercase. Return nothing but a valid JSON array of strings without a code block.",
+    "baseline": "[\"dolphin shark\"]",
+    "response": "[\"dolphin\", \"shark\"]",
+    "before": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-004",
+    "change": "lost",
+    "family": "lines",
+    "query": "Starting from chalk, dolphin, honey, put the items in reverse order with lowercase. Limit your response to one word per line, without bullets or numbering.",
+    "baseline": "honey\ndolphin\nchalk",
+    "response": "dolphin\nhoney\nchalk",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": false,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-005",
+    "change": "fixed",
+    "family": "pipes",
+    "query": "Starting from bird, island, put the items in original order with uppercase. Limit your response to one line of words separated by | without spaces.",
+    "baseline": "Bird|Island",
+    "response": "BIRD|ISLAND",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": false
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-031",
+    "change": "lost",
+    "family": "csv",
+    "query": "For this sequence: arrow, butter, truck, use original order with lowercase. Output one line of comma-separated words without spaces only.",
+    "baseline": "arrow,butter,truck",
+    "response": "arrow, butter, truck",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-061",
+    "change": "fixed",
+    "family": "csv",
+    "query": "Process these entries: bronze, fjord, pepper. Use both original order and lowercase. The output should contain only one line of comma-separated words without spaces.",
+    "baseline": "bronze, fjord, pepper",
+    "response": "bronze,fjord,pepper",
+    "before": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-068",
+    "change": "fixed",
+    "family": "json",
+    "query": "Process these entries: chip, hill, amber. Use both original order and uppercase. The output should contain only a valid JSON array of strings without a code block.",
+    "baseline": "[\n  \"chip\",\n  \"hill\",\n  \"amber\"\n]",
+    "response": "[\n    \"CHIP\",\n    \"HILL\",\n    \"AMBER\"\n]",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": false
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-076",
+    "change": "fixed",
+    "family": "lines",
+    "query": "Use the following words: brook, shell, island. Write the result in original order and lowercase. Return nothing but one word per line, without bullets or numbering.",
+    "baseline": "shell",
+    "response": "brook\nshell\nisland",
+    "before": {
+      "format": false,
+      "sequence": false,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-077",
+    "change": "lost",
+    "family": "pipes",
+    "query": "Use the following words: butter, nectar. Write the result in reverse order and uppercase. Return nothing but one line of words separated by | without spaces.",
+    "baseline": "NECTAR|BUTTER",
+    "response": "NECTAR BUTTER",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "random",
+    "id": "test-080",
+    "change": "fixed",
+    "family": "json",
+    "query": "Use the following words: shark, dolphin. Write the result in reverse order and lowercase. Return nothing but a valid JSON array of strings without a code block.",
+    "baseline": "[\"dolphin shark\"]",
+    "response": "[\"dolphin\", \"shark\"]",
+    "before": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "reflective",
+    "id": "test-004",
+    "change": "lost",
+    "family": "lines",
+    "query": "Starting from chalk, dolphin, honey, put the items in reverse order with lowercase. Limit your response to one word per line, without bullets or numbering.",
+    "baseline": "honey\ndolphin\nchalk",
+    "response": "honey dolphin chalk",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "reflective",
+    "id": "test-007",
+    "change": "lost",
+    "family": "csv",
+    "query": "Starting from turtle, ant, brook, put the items in reverse order with lowercase. Limit your response to one line of comma-separated words without spaces.",
+    "baseline": "brook,ant,turtle",
+    "response": "brook, ant, turtle",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "reflective",
+    "id": "test-031",
+    "change": "lost",
+    "family": "csv",
+    "query": "For this sequence: arrow, butter, truck, use original order with lowercase. Output one line of comma-separated words without spaces only.",
+    "baseline": "arrow,butter,truck",
+    "response": "arrow, butter, truck",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "reflective",
+    "id": "test-052",
+    "change": "lost",
+    "family": "lines",
+    "query": "You receive lilac, whale, dolphin. Format them in lowercase and reverse order. Deliver only one word per line, without bullets or numbering.",
+    "baseline": "dolphin\nwhale\nlilac",
+    "response": "dolphin, whale, lilac",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "reflective",
+    "id": "test-053",
+    "change": "fixed",
+    "family": "pipes",
+    "query": "You receive hill, wagon. Format them in uppercase and original order. Deliver only one line of words separated by | without spaces.",
+    "baseline": "HILL WAGON",
+    "response": "HILL|WAGON",
+    "before": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "reflective",
+    "id": "test-068",
+    "change": "fixed",
+    "family": "json",
+    "query": "Process these entries: chip, hill, amber. Use both original order and uppercase. The output should contain only a valid JSON array of strings without a code block.",
+    "baseline": "[\n  \"chip\",\n  \"hill\",\n  \"amber\"\n]",
+    "response": "[\"CHIP\", \"HILL\", \"AMBER\"]",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": false
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "reflective",
+    "id": "test-080",
+    "change": "fixed",
+    "family": "json",
+    "query": "Use the following words: shark, dolphin. Write the result in reverse order and lowercase. Return nothing but a valid JSON array of strings without a code block.",
+    "baseline": "[\"dolphin shark\"]",
+    "response": "[\"dolphin\", \"shark\"]",
+    "before": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "halving",
+    "id": "test-004",
+    "change": "lost",
+    "family": "lines",
+    "query": "Starting from chalk, dolphin, honey, put the items in reverse order with lowercase. Limit your response to one word per line, without bullets or numbering.",
+    "baseline": "honey\ndolphin\nchalk",
+    "response": "dolphin\nhoney\nchalk",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": false,
+      "case": true
+    }
+  },
+  {
+    "method": "halving",
+    "id": "test-007",
+    "change": "lost",
+    "family": "csv",
+    "query": "Starting from turtle, ant, brook, put the items in reverse order with lowercase. Limit your response to one line of comma-separated words without spaces.",
+    "baseline": "brook,ant,turtle",
+    "response": "brook, ant, turtle",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "halving",
+    "id": "test-031",
+    "change": "lost",
+    "family": "csv",
+    "query": "For this sequence: arrow, butter, truck, use original order with lowercase. Output one line of comma-separated words without spaces only.",
+    "baseline": "arrow,butter,truck",
+    "response": "arrow, butter, truck",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "halving",
+    "id": "test-051",
+    "change": "fixed",
+    "family": "bullets",
+    "query": "You receive kite, bean. Format them in lowercase and original order. Deliver only a list with one word per line, each line starting with a hyphen and one space.",
+    "baseline": " kite bean",
+    "response": "- kite\n- bean",
+    "before": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "halving",
+    "id": "test-076",
+    "change": "fixed",
+    "family": "lines",
+    "query": "Use the following words: brook, shell, island. Write the result in original order and lowercase. Return nothing but one word per line, without bullets or numbering.",
+    "baseline": "shell",
+    "response": "brook\nshell\nisland",
+    "before": {
+      "format": false,
+      "sequence": false,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "halving",
+    "id": "test-077",
+    "change": "lost",
+    "family": "pipes",
+    "query": "Use the following words: butter, nectar. Write the result in reverse order and uppercase. Return nothing but one line of words separated by | without spaces.",
+    "baseline": "NECTAR|BUTTER",
+    "response": "NECTAR BUTTER",
+    "before": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    }
+  },
+  {
+    "method": "halving",
+    "id": "test-080",
+    "change": "fixed",
+    "family": "json",
+    "query": "Use the following words: shark, dolphin. Write the result in reverse order and lowercase. Return nothing but a valid JSON array of strings without a code block.",
+    "baseline": "[\"dolphin shark\"]",
+    "response": "[\"dolphin\", \"shark\"]",
+    "before": {
+      "format": false,
+      "sequence": true,
+      "case": true
+    },
+    "after": {
+      "format": true,
+      "sequence": true,
+      "case": true
+    }
+  }
+]
