@@ -204,7 +204,7 @@ L 729.54 338.688
    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162740" x="41.58" y="36.946937" transform="rotate(-0 41.58 36.946937)">Полное выполнение задания</text>
   </g>
   <g id="text_19">
-   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4a5a72" x="41.58" y="66.028184" transform="rotate(-0 41.58 66.028184)">Test: 84 одинаковых запросов. Над столбцом – доля и число успехов.</text>
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4a5a72" x="41.58" y="66.028184" transform="rotate(-0 41.58 66.028184)">Один и тот же набор из 84 запросов для всех методов. Доля и число успехов на Test.</text>
   </g>
  </g>
  <defs>

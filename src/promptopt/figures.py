@@ -55,7 +55,7 @@ def generate(out: Path):
             fig.savefig(dest / f"{name}.{ext}", dpi=175, facecolor="white", **kwargs)
         plt.close(fig)
 
-    fig, ax = chart("Полное выполнение задания", f"Test: {n} одинаковых запросов. Над столбцом – доля и число успехов.")
+    fig, ax = chart("Полное выполнение задания", f"Один и тот же набор из {n} запросов для всех методов. Доля и число успехов на Test.")
     bars = ax.bar(x, main, color=colors, width=.63)
     ax.set_xticks(x, labels)
     ax.set_ylabel("TSR, %")
