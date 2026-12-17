@@ -78,6 +78,9 @@ def generate(out: Path):
             b = [100*p["tsr"] for p in points]
             ax.plot(a, b, marker=marker, markersize=8 if method == "random" else 6,
                     label=LABELS[method], color=COLORS[method], lw=2.3, ls=style)
+        if len(set(round(p["tsr"], 8) for p in data["trajectories"] if p["method"] in {"random","reflective"})) == 1:
+            ax.text(.5, .47, "Обе линии совпадают: результат не менялся",
+                    transform=ax.transAxes, ha="center", color=DIM, fontsize=11)
         ax.set_ylabel("Лучший TSR на Train, %")
         ax.set_xlabel(axis, labelpad=8)
         ax.set_xticks(sorted({p[key] for p in data["trajectories"] if p["method"] in {"random","reflective"}}))
