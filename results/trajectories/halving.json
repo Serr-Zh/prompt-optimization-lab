@@ -1,0 +1,315 @@
+{
+  "method": "halving",
+  "prompt": "Understand user requests, format words as specified, maintain case sensitivity.",
+  "prompt_id": "d2d450aa7173",
+  "winner": 1,
+  "trajectory": [
+    {
+      "step": 0,
+      "leader": 0,
+      "n": 12,
+      "note": "initial",
+      "score": {
+        "n": 12,
+        "successes": 3,
+        "tsr": 0.25,
+        "ila": 0.5833333333333333,
+        "errors": {
+          "sequence": 6,
+          "format": 8,
+          "case": 1
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 36,
+        "target": 36,
+        "optimizer": 0,
+        "input": 2015,
+        "output": 235,
+        "seconds": 26.247764040000106,
+        "physical_calls": 0,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 1,
+      "leader": 1,
+      "n": 12,
+      "note": "valid",
+      "score": {
+        "n": 12,
+        "successes": 4,
+        "tsr": 0.3333333333333333,
+        "ila": 0.6666666666666667,
+        "errors": {
+          "format": 7,
+          "sequence": 4,
+          "case": 1
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 49,
+        "target": 48,
+        "optimizer": 1,
+        "input": 2788,
+        "output": 329,
+        "seconds": 35.61692439700005,
+        "physical_calls": 0,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 2,
+      "leader": 1,
+      "n": 12,
+      "note": "valid",
+      "score": {
+        "n": 12,
+        "successes": 4,
+        "tsr": 0.3333333333333333,
+        "ila": 0.6666666666666667,
+        "errors": {
+          "format": 7,
+          "sequence": 4,
+          "case": 1
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 62,
+        "target": 60,
+        "optimizer": 2,
+        "input": 3501,
+        "output": 421,
+        "seconds": 44.728011191999826,
+        "physical_calls": 0,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 3,
+      "leader": 1,
+      "n": 12,
+      "note": "valid",
+      "score": {
+        "n": 12,
+        "successes": 4,
+        "tsr": 0.3333333333333333,
+        "ila": 0.6666666666666667,
+        "errors": {
+          "format": 7,
+          "sequence": 4,
+          "case": 1
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 75,
+        "target": 72,
+        "optimizer": 3,
+        "input": 4286,
+        "output": 521,
+        "seconds": 54.36810072299966,
+        "physical_calls": 0,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 4,
+      "leader": 1,
+      "n": 12,
+      "note": "valid",
+      "score": {
+        "n": 12,
+        "successes": 4,
+        "tsr": 0.3333333333333333,
+        "ila": 0.6666666666666667,
+        "errors": {
+          "format": 7,
+          "sequence": 4,
+          "case": 1
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 88,
+        "target": 84,
+        "optimizer": 4,
+        "input": 5011,
+        "output": 638,
+        "seconds": 64.53036470899985,
+        "physical_calls": 0,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 5,
+      "leader": 4,
+      "n": 36,
+      "note": "promotion",
+      "score": {
+        "n": 36,
+        "successes": 9,
+        "tsr": 0.25,
+        "ila": 0.6203703703703703,
+        "errors": {
+          "sequence": 13,
+          "format": 22,
+          "case": 6
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 136,
+        "target": 132,
+        "optimizer": 4,
+        "input": 7687,
+        "output": 956,
+        "seconds": 105.84712760199977,
+        "physical_calls": 24,
+        "technical_failures": 0
+      }
+    }
+  ],
+  "cap": 208,
+  "cost": {
+    "calls": 208,
+    "target": 204,
+    "optimizer": 4,
+    "input": 11659,
+    "output": 1445,
+    "seconds": 166.55994464800006,
+    "physical_calls": 60,
+    "technical_failures": 0
+  },
+  "candidates": [
+    {
+      "text": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "prompt_id": "af40dc8befa5",
+      "step": 0,
+      "parent": null,
+      "status": "control",
+      "decision": "outside_train_shortlist",
+      "train": {
+        "n": 36,
+        "successes": 8,
+        "tsr": 0.2222222222222222,
+        "ila": 0.5185185185185186,
+        "errors": {
+          "sequence": 17,
+          "format": 27,
+          "case": 8
+        },
+        "failures": 0
+      },
+      "validation": null
+    },
+    {
+      "text": "Understand user requests, format words as specified, maintain case sensitivity.",
+      "prompt_id": "d2d450aa7173",
+      "step": 1,
+      "parent": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "status": "valid",
+      "decision": "selected",
+      "train": {
+        "n": 36,
+        "successes": 8,
+        "tsr": 0.2222222222222222,
+        "ila": 0.5277777777777778,
+        "errors": {
+          "format": 26,
+          "sequence": 17,
+          "case": 8
+        },
+        "failures": 0
+      },
+      "validation": {
+        "n": 36,
+        "successes": 7,
+        "tsr": 0.19444444444444445,
+        "ila": 0.5740740740740741,
+        "errors": {
+          "format": 25,
+          "case": 8,
+          "sequence": 13
+        },
+        "failures": 0
+      }
+    },
+    {
+      "text": "Format text according to user-defined rules exactly.",
+      "prompt_id": "22466b4d3f6e",
+      "step": 2,
+      "parent": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "status": "valid",
+      "decision": "eliminated_at_screening",
+      "train": {
+        "n": 12,
+        "successes": 2,
+        "tsr": 0.16666666666666666,
+        "ila": 0.6111111111111112,
+        "errors": {
+          "format": 8,
+          "sequence": 6
+        },
+        "failures": 0
+      },
+      "validation": null
+    },
+    {
+      "text": "Format text according to specified style, case, and output format with precision.",
+      "prompt_id": "9dfd0d49142a",
+      "step": 3,
+      "parent": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "status": "valid",
+      "decision": "eliminated_at_screening",
+      "train": {
+        "n": 12,
+        "successes": 2,
+        "tsr": 0.16666666666666666,
+        "ila": 0.6944444444444444,
+        "errors": {
+          "format": 8,
+          "case": 1,
+          "sequence": 2
+        },
+        "failures": 0
+      },
+      "validation": null
+    },
+    {
+      "text": "Understand user requests precisely and format text accordingly.",
+      "prompt_id": "949492f9a586",
+      "step": 4,
+      "parent": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "status": "valid",
+      "decision": "lower_validation_rank",
+      "train": {
+        "n": 36,
+        "successes": 9,
+        "tsr": 0.25,
+        "ila": 0.6203703703703703,
+        "errors": {
+          "sequence": 13,
+          "format": 22,
+          "case": 6
+        },
+        "failures": 0
+      },
+      "validation": {
+        "n": 36,
+        "successes": 5,
+        "tsr": 0.1388888888888889,
+        "ila": 0.5462962962962963,
+        "errors": {
+          "format": 26,
+          "case": 7,
+          "sequence": 16
+        },
+        "failures": 0
+      }
+    }
+  ]
+}

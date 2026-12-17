@@ -1,0 +1,32 @@
+{
+  "inputs": "de655236156e8ab50b6e7aff0d659a23f398bf51c12af84088a09a80785e3ded",
+  "winners": {
+    "baseline": {
+      "prompt_id": "af40dc8befa5",
+      "prompt": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "winner": 0
+    },
+    "rewrite": {
+      "prompt_id": "def066077913",
+      "prompt": "Translate instructions to meet user needs precisely.",
+      "winner": 1
+    },
+    "random": {
+      "prompt_id": "22466b4d3f6e",
+      "prompt": "Format text according to user-defined rules exactly.",
+      "winner": 2
+    },
+    "reflective": {
+      "prompt_id": "74d57c46e78b",
+      "prompt": "Format text according to guidelines without relying on examples or specific formats",
+      "winner": 3
+    },
+    "halving": {
+      "prompt_id": "d2d450aa7173",
+      "prompt": "Understand user requests, format words as specified, maintain case sensitivity.",
+      "winner": 1
+    }
+  },
+  "search": "3b37bfe7b6157ea516f88f594d8d00f4afe9b1a46075b215c00c879034bae966",
+  "sha256": "2d3136276fb302674f1321b558d6d52a5668ab29603ca574f979ddd0b05ee981"
+}
