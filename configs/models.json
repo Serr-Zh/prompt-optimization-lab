@@ -1,0 +1,5 @@
+{
+  "q25-small": {"repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF", "revision": "9217f5db79a29953eb74d5343926648285ec7e67", "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf", "bytes": 491400032, "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db", "quant": "Q4_K_M"},
+  "q25": {"repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF", "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9", "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf", "bytes": 1117320736, "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e", "quant": "Q4_K_M"},
+  "q3": {"repo": "Qwen/Qwen3-0.6B-GGUF", "revision": "23749fefcc72300e3a2ad315e1317431b06b590a", "file": "Qwen3-0.6B-Q8_0.gguf", "bytes": 639446688, "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031", "quant": "Q8_0"}
+}
