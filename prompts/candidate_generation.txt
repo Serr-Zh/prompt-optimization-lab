@@ -1,0 +1,4 @@
+Create a distinct improved system instruction for a word formatting assistant. It must handle any requested order, case and output format. Use a short imperative sentence or two, at most 40 words. No specific input words, no example and no explanation.
+
+Original: {parent}
+Replacement:

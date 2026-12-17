@@ -8,8 +8,8 @@ def digest(obj) -> str:
     return hashlib.sha256(json.dumps(obj, sort_keys=True).encode()).hexdigest()
 
 
-def read(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
+def read(path: Path | str):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
 def dump(path: Path, obj):

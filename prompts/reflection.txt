@@ -1,0 +1,5 @@
+Improve the current system instruction for a word formatting assistant. Use the failed checks below to prevent recurring errors across all formats, cases and word orders. Never copy example words or require one specific format. Return only a general imperative instruction of at most 40 words.
+
+Current: {parent}
+Diagnostics: {feedback}
+Replacement:
