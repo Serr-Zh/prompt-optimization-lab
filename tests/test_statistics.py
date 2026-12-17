@@ -15,3 +15,8 @@ def test_paired_statistics():
         contrast(x, y[:-1], 10, 4)
     with pytest.raises(ValueError):
         bootstrap([1, 0, 1], ["a", "a", "b"], 10, 4)
+
+
+def test_pareto():
+    from promptopt.figures import frontier
+    assert frontier([(0, .1), (12, .1), (13, .2), (20, .15), (13, .2)]) == [True, False, True, False, True]
