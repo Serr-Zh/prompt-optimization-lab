@@ -15,12 +15,12 @@
     "n": 36,
     "groups": 18,
     "words": 24,
-    "sha256": "c55ce6791cd22298f8bb8ff3b8fbf05351c6a970dfde99234edcf0f2772f8f03"
+    "sha256": "f5a9cd7f93301edbdf2626c75f06b36fad812e70cd718daa962591995c2ace32"
   },
   "test": {
     "n": 84,
     "groups": 42,
     "words": 48,
-    "sha256": "d42644fe20321ba91e9351674798613adbbcab92cea6cd703ecb09f37e4e3e80"
+    "sha256": "5760981ceadf0d8a4772b8bcfd29355937fc3428f145b8ec1da8c1ad821e5229"
   }
 }

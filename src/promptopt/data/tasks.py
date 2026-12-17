@@ -10,12 +10,12 @@ LEXICON = {
     "train": ("apple ocean piano tiger pearl rocket peach bear comet coral cape planet "
               "moon forest leaf bread violin owl desk stone train beach acorn camel "
               "avocado lily drone velvet wheat fox bottle pencil cedar lemon drum plum"),
-    "validation": ("rabbit candle chair grape mirror lake mug rose river balloon owllet "
-                   "basket cave moss storm lemony pine frog quartz cliff chest cloud snow bark"),
-    "test": ("melon cometary cheese eagle panda honey whale sand star cactus butter pepper "
-             "bean turtle palace swing cherrywood bronze kite garden spoon chalk hill jade "
-             "ant willow cotton amber kettle shark fjord orange lilac cherryade mist beetle "
-             "truck dolphin peachy cottonwood island chip bird forested wagon canoe arrow shell")
+    "validation": ("rabbit candle chair grape mirror lake mug rose river balloon bamboo "
+                   "basket cave moss storm marble pine frog quartz cliff chest cloud snow bark"),
+    "test": ("melon brick cheese eagle panda honey whale sand star cactus butter pepper "
+             "bean turtle palace swing pebble bronze kite garden spoon chalk hill jade "
+             "ant willow cotton amber kettle shark fjord orange lilac poppy mist beetle "
+             "truck dolphin brook lantern island chip bird nectar wagon canoe arrow shell")
 }
 # One independent wording block per group. No group crosses partitions.
 WORDS = {

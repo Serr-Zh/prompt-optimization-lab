@@ -1,0 +1,4 @@
+The assistant must transform short lists of words into the requested format, case and order. Improve the following system instruction for all such tasks. Use at most 40 words. Output only the replacement instruction.
+
+Original: {parent}
+Replacement:
