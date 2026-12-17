@@ -1,0 +1,26 @@
+{
+  "pilot": {
+    "n": 12,
+    "groups": 6,
+    "words": 12,
+    "sha256": "b75ae11b3f472c47ef4cefdbbfbd4979f8a696e56733242fcaa25afe4cf92528"
+  },
+  "train": {
+    "n": 60,
+    "groups": 30,
+    "words": 36,
+    "sha256": "8e69a8d8aad480e35bf20cd52e6eb67d1612db3306873386ac57cb5fdaa2949c"
+  },
+  "validation": {
+    "n": 36,
+    "groups": 18,
+    "words": 24,
+    "sha256": "c55ce6791cd22298f8bb8ff3b8fbf05351c6a970dfde99234edcf0f2772f8f03"
+  },
+  "test": {
+    "n": 84,
+    "groups": 42,
+    "words": 48,
+    "sha256": "d42644fe20321ba91e9351674798613adbbcab92cea6cd703ecb09f37e4e3e80"
+  }
+}
