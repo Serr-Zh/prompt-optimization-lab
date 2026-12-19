@@ -9,7 +9,7 @@ from promptopt.models.local import download, models
 
 def main():
     parser = argparse.ArgumentParser(prog="promptopt")
-    parser.add_argument("command", choices=["prepare", "download", "pilot", "search", "test", "analyze", "compare", "explain", "figures", "transfer", "smoke"])
+    parser.add_argument("command", choices=["prepare", "download", "pilot", "sweep", "search", "test", "analyze", "compare", "explain", "figures", "transfer", "smoke"])
     parser.add_argument("--model", default="q25", choices=list(models()), help="For pilot/download only")
     parser.add_argument("--weights", type=Path, default=Path("weights"))
     parser.add_argument("--out", type=Path, default=Path("runs/local"))
@@ -20,7 +20,12 @@ def main():
     group.add_argument("--split", choices=["train", "validation", "test"])
     group.add_argument("--id", dest="task_id", help="Task ID, e.g. test-007")
     group.add_argument("--methods", nargs="+", help="For compare: reference candidate")
+    sweep_args = parser.add_argument_group("sweep")
+    sweep_args.add_argument("--seeds", nargs="+", type=int)
+    sweep_args.add_argument("--phase", choices=["search", "test"])
     args = parser.parse_args()
+    if args.command != "sweep" and (args.phase or args.seeds):
+        parser.error("--phase and --seeds require sweep")
     if args.command in ("compare", "explain"):
         import json
         if not (args.split and args.methods):
@@ -43,7 +48,15 @@ def main():
     if args.split or args.task_id is not None or args.methods:
         parser.error("--split, --id and --methods are only available for compare or explain")
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
-    if args.command == "prepare":
+    if args.command == "sweep":
+        from promptopt.sweep import sweep
+        if not args.phase or not args.seeds:
+            parser.error("sweep requires --seeds and --phase")
+        try:
+            sweep(read(args.config), args.seeds, args.phase, args.out, args.weights, args.resume)
+        except (ValueError, KeyError, OSError, ImportError) as exc:
+            parser.error(str(exc))
+    elif args.command == "prepare":
         print(prepare())
     elif args.command == "download":
         print(download(args.model, args.weights))
