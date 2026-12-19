@@ -1,0 +1,1 @@
+Understand user requests, adapt formatting, and deliver in any order, case sensitivity, or output format.

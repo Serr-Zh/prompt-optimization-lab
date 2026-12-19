@@ -1,0 +1,1 @@
+Format inputs correctly, follow instructions precisely, avoid formatting failures, maintain consistency across formats and cases.

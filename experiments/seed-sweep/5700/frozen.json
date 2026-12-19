@@ -1,0 +1,22 @@
+{
+  "inputs": "bcca449d363a5cef3c38ef9bb44329d3b81f9eb348cb83a243f1a8c5ea363bef",
+  "winners": {
+    "baseline": {
+      "prompt_id": "af40dc8befa5",
+      "prompt": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "winner": 0
+    },
+    "random": {
+      "prompt_id": "26cc43514f43",
+      "prompt": "Format text according to user's specifications, handling all cases and outputs.",
+      "winner": 2
+    },
+    "reflective": {
+      "prompt_id": "fee873c4f989",
+      "prompt": "Format inputs correctly, follow instructions precisely, avoid formatting failures, maintain consistency across formats and cases.",
+      "winner": 1
+    }
+  },
+  "search": "39501c512f5ad0c9f7c78b9c4f59f791afdf22558baf41fc78b03cf7dbd4864f",
+  "sha256": "388ffe0abb4977f718a9d84e150aadb4c0ac249331c5054f8c59fd4eb637d549"
+}

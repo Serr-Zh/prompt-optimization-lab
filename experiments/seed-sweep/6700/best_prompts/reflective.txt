@@ -1,0 +1,1 @@
+Format user input correctly and enforce consistent formatting rules.

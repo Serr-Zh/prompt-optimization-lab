@@ -1,0 +1,48 @@
+[
+  {
+    "id": "formatlab-cpu-01-seed-5700",
+    "model": "q25",
+    "threads": 6,
+    "target_seed": 1234,
+    "optimizer_seed": 5700,
+    "rewrite_seed": 91,
+    "train_seed": 313,
+    "bootstrap_seed": 2026,
+    "bootstrap_samples": 10000,
+    "proposals": 4,
+    "uniform_examples": 24,
+    "halving_initial": 12,
+    "halving_survivors": 2,
+    "halving_final": 36,
+    "validation_slots": 2,
+    "search_call_cap": 208,
+    "methods": [
+      "baseline",
+      "random",
+      "reflective"
+    ]
+  },
+  {
+    "id": "formatlab-cpu-01-seed-6700",
+    "model": "q25",
+    "threads": 6,
+    "target_seed": 1234,
+    "optimizer_seed": 6700,
+    "rewrite_seed": 91,
+    "train_seed": 313,
+    "bootstrap_seed": 2026,
+    "bootstrap_samples": 10000,
+    "proposals": 4,
+    "uniform_examples": 24,
+    "halving_initial": 12,
+    "halving_survivors": 2,
+    "halving_final": 36,
+    "validation_slots": 2,
+    "search_call_cap": 208,
+    "methods": [
+      "baseline",
+      "random",
+      "reflective"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "configuration": {
+    "id": "formatlab-cpu-01-seed-6700",
+    "model": "q25",
+    "threads": 6,
+    "target_seed": 1234,
+    "optimizer_seed": 6700,
+    "rewrite_seed": 91,
+    "train_seed": 313,
+    "bootstrap_seed": 2026,
+    "bootstrap_samples": 10000,
+    "proposals": 4,
+    "uniform_examples": 24,
+    "halving_initial": 12,
+    "halving_survivors": 2,
+    "halving_final": 36,
+    "validation_slots": 2,
+    "search_call_cap": 208,
+    "methods": [
+      "baseline",
+      "random",
+      "reflective"
+    ]
+  },
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "quant": "Q4_K_M"
+  },
+  "parameters": {
+    "target": {
+      "max_tokens": 40,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0
+    },
+    "optimizer": {
+      "max_tokens": 80,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "top_k": 40,
+      "min_p": 0.0
+    }
+  },
+  "backend_version": "0.3.38",
+  "inputs": {
+    "prompts/candidate_generation.txt": "d69057b74e1345cedcd88893fa454c2e824c5c7a12b5c618ea9d0901b64e0690",
+    "prompts/editor.txt": "4e05fbda13a9672c157fe7e4243bcb866d3449dad0d67e93d73639368847b080",
+    "prompts/initial.txt": "abce60534e7981c7add4a92f910b3ceadf4b685d8f2b0df61bd236ad1046bc15",
+    "prompts/reflection.txt": "d2ee2adec2ac4eb0183b4a7bc08b94bbc7f5f935d1dc4567ed1ee8a2b1857cda",
+    "prompts/rewrite.txt": "4c6cbfa228c98ae13337b70afab5ac6c10a8db83d6218241e78cbbf577ff46f7",
+    "data/processed/manifest.json": "9592a2d9def70a59c3f28c3df749235341aacadd04ec0f532d51d30734b2ff10"
+  }
+}

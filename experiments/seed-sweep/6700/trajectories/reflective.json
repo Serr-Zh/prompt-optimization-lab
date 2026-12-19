@@ -1,0 +1,288 @@
+{
+  "method": "reflective",
+  "prompt": "Format user input correctly and enforce consistent formatting rules.",
+  "prompt_id": "5960d87de4b1",
+  "winner": 2,
+  "trajectory": [
+    {
+      "step": 0,
+      "leader": 0,
+      "n": 24,
+      "note": "initial",
+      "score": {
+        "n": 24,
+        "successes": 5,
+        "tsr": 0.20833333333333334,
+        "ila": 0.5416666666666667,
+        "errors": {
+          "sequence": 11,
+          "format": 18,
+          "case": 4
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 36,
+        "target": 36,
+        "optimizer": 0,
+        "input": 2015,
+        "output": 237,
+        "seconds": 16.261804302223027,
+        "physical_calls": 0,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 1,
+      "leader": 0,
+      "n": 24,
+      "note": "valid",
+      "score": {
+        "n": 24,
+        "successes": 5,
+        "tsr": 0.20833333333333334,
+        "ila": 0.5416666666666667,
+        "errors": {
+          "sequence": 11,
+          "format": 18,
+          "case": 4
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 61,
+        "target": 60,
+        "optimizer": 1,
+        "input": 3754,
+        "output": 413,
+        "seconds": 29.4221672010608,
+        "physical_calls": 25,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 2,
+      "leader": 2,
+      "n": 24,
+      "note": "valid",
+      "score": {
+        "n": 24,
+        "successes": 6,
+        "tsr": 0.25,
+        "ila": 0.6527777777777778,
+        "errors": {
+          "format": 14,
+          "sequence": 9,
+          "case": 2
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 86,
+        "target": 84,
+        "optimizer": 2,
+        "input": 5277,
+        "output": 593,
+        "seconds": 43.00118069909513,
+        "physical_calls": 50,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 3,
+      "leader": 2,
+      "n": 24,
+      "note": "valid",
+      "score": {
+        "n": 24,
+        "successes": 6,
+        "tsr": 0.25,
+        "ila": 0.6527777777777778,
+        "errors": {
+          "format": 14,
+          "sequence": 9,
+          "case": 2
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 111,
+        "target": 108,
+        "optimizer": 3,
+        "input": 7097,
+        "output": 792,
+        "seconds": 57.18374429922551,
+        "physical_calls": 75,
+        "technical_failures": 0
+      }
+    },
+    {
+      "step": 4,
+      "leader": 2,
+      "n": 24,
+      "note": "valid",
+      "score": {
+        "n": 24,
+        "successes": 6,
+        "tsr": 0.25,
+        "ila": 0.6527777777777778,
+        "errors": {
+          "format": 14,
+          "sequence": 9,
+          "case": 2
+        },
+        "failures": 0
+      },
+      "cost": {
+        "calls": 136,
+        "target": 132,
+        "optimizer": 4,
+        "input": 8629,
+        "output": 972,
+        "seconds": 70.5953964991495,
+        "physical_calls": 100,
+        "technical_failures": 0
+      }
+    }
+  ],
+  "cap": 208,
+  "cost": {
+    "calls": 208,
+    "target": 204,
+    "optimizer": 4,
+    "input": 12565,
+    "output": 1460,
+    "seconds": 103.96633079834282,
+    "physical_calls": 172,
+    "technical_failures": 0
+  },
+  "candidates": [
+    {
+      "text": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "prompt_id": "af40dc8befa5",
+      "step": 0,
+      "parent": null,
+      "status": "control",
+      "decision": "lower_validation_rank",
+      "train": {
+        "n": 24,
+        "successes": 5,
+        "tsr": 0.20833333333333334,
+        "ila": 0.5416666666666667,
+        "errors": {
+          "sequence": 11,
+          "format": 18,
+          "case": 4
+        },
+        "failures": 0
+      },
+      "validation": {
+        "n": 36,
+        "successes": 4,
+        "tsr": 0.1111111111111111,
+        "ila": 0.4722222222222222,
+        "errors": {
+          "format": 30,
+          "case": 11,
+          "sequence": 16
+        },
+        "failures": 0
+      }
+    },
+    {
+      "text": "Help users improve word formats by avoiding errors in sequence, case, and format across all inputs.",
+      "prompt_id": "d68bcb628977",
+      "step": 1,
+      "parent": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "status": "valid",
+      "decision": "outside_train_shortlist",
+      "train": {
+        "n": 24,
+        "successes": 4,
+        "tsr": 0.16666666666666666,
+        "ila": 0.5555555555555556,
+        "errors": {
+          "sequence": 12,
+          "format": 17,
+          "case": 3
+        },
+        "failures": 0
+      },
+      "validation": null
+    },
+    {
+      "text": "Format user input correctly and enforce consistent formatting rules.",
+      "prompt_id": "5960d87de4b1",
+      "step": 2,
+      "parent": "You are a helpful assistant. Follow the user's instructions carefully.",
+      "status": "valid",
+      "decision": "selected",
+      "train": {
+        "n": 24,
+        "successes": 6,
+        "tsr": 0.25,
+        "ila": 0.6527777777777778,
+        "errors": {
+          "format": 14,
+          "sequence": 9,
+          "case": 2
+        },
+        "failures": 0
+      },
+      "validation": {
+        "n": 36,
+        "successes": 6,
+        "tsr": 0.16666666666666666,
+        "ila": 0.5740740740740741,
+        "errors": {
+          "format": 26,
+          "case": 8,
+          "sequence": 12
+        },
+        "failures": 0
+      }
+    },
+    {
+      "text": "Format input according to consistent rules, addressing all format, sequence, and case issues, without relying on examples.",
+      "prompt_id": "61b508ec9f31",
+      "step": 3,
+      "parent": "Format user input correctly and enforce consistent formatting rules.",
+      "status": "valid",
+      "decision": "outside_train_shortlist",
+      "train": {
+        "n": 24,
+        "successes": 4,
+        "tsr": 0.16666666666666666,
+        "ila": 0.5833333333333333,
+        "errors": {
+          "format": 16,
+          "sequence": 11,
+          "case": 3
+        },
+        "failures": 0
+      },
+      "validation": null
+    },
+    {
+      "text": "Ensure consistent formatting rules across input formats and cases.",
+      "prompt_id": "97a041ba3509",
+      "step": 4,
+      "parent": "Format user input correctly and enforce consistent formatting rules.",
+      "status": "valid",
+      "decision": "outside_train_shortlist",
+      "train": {
+        "n": 24,
+        "successes": 4,
+        "tsr": 0.16666666666666666,
+        "ila": 0.5972222222222222,
+        "errors": {
+          "format": 16,
+          "sequence": 9,
+          "case": 4
+        },
+        "failures": 0
+      },
+      "validation": null
+    }
+  ]
+}
