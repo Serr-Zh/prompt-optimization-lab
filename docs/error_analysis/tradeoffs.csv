@@ -1,0 +1,10 @@
+﻿id,method,fixed,lost
+test-050,random,sequence,format
+test-050,halving,sequence,format
+test-058,halving,sequence,case
+test-064,random,sequence,format
+test-064,reflective,sequence,format
+test-064,halving,sequence,format+case
+test-066,rewrite,format,sequence
+test-066,halving,format,sequence
+test-082,reflective,sequence,case
