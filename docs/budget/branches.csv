@@ -1,0 +1,8 @@
+﻿seed,method,train_leader,validation_winner,calls,logical_tokens,physical_tokens,validation_tokens,extra_successes,earliest_peak_tsr,attempt_tokens,late_tokens,tokens_per_extra_success
+4700,random,4,2,208,12973,12973,4283,0,0,6440,3261,
+4700,reflective,0,3,208,14235,11985,4487,0,0,7498,3699,
+4700,halving,4,1,208,13104,3794,4461,,,,,
+5700,random,2,2,208,13438,13438,4527,0,0,6659,3341,
+5700,reflective,1,1,208,14576,12324,4869,2,1,7455,3675,3727.5
+6700,random,4,2,208,13715,13715,4702,1,2,6761,3229,6761.0
+6700,reflective,2,2,208,14025,11773,4424,1,2,7349,3731,7349.0
