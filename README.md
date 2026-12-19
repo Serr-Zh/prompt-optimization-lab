@@ -106,7 +106,7 @@ python scripts/export_tables.py --out results
 python scripts/check_notebooks.py
 ```
 
-[Перенос Git и точное окружение](docs/reproducibility.md) · [Что объяснять на защите](docs/project_explanation.md) · [Ограничения](docs/limitations.md). Инструкция для PowerShell приведена для удобства. Проверка выполнялась на Linux, не на Windows.
+[Перенос Git и точное окружение](docs/reproducibility.md) · [Что объяснять на защите](docs/project_explanation.md) · [Ограничения](docs/limitations.md). Тесты, ноутбуки и пересчёт архивных метрик проверены на Linux и Windows 11. Генерация проверена на Linux.
 
 ## Лицензии
 
