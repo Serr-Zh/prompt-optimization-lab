@@ -9,14 +9,31 @@ from promptopt.models.local import download, models
 
 def main():
     parser = argparse.ArgumentParser(prog="promptopt")
-    parser.add_argument("command", choices=["prepare", "download", "pilot", "search", "test", "analyze", "figures", "transfer", "smoke"])
+    parser.add_argument("command", choices=["prepare", "download", "pilot", "search", "test", "analyze", "explain", "figures", "transfer", "smoke"])
     parser.add_argument("--model", default="q25", choices=list(models()), help="For pilot/download only")
     parser.add_argument("--weights", type=Path, default=Path("weights"))
     parser.add_argument("--out", type=Path, default=Path("runs/local"))
     parser.add_argument("--config", type=Path, default=Path("configs/main.json"))
     parser.add_argument("--threads", type=int, default=6, help="Pilot threads; main uses config")
     parser.add_argument("--resume", action="store_true")
+    group = parser.add_argument_group("explain")
+    group.add_argument("--split", choices=["train", "validation", "test"])
+    group.add_argument("--id", dest="task_id", help="Task ID, e.g. test-007")
+    group.add_argument("--methods", nargs="+", help="Methods in display order")
     args = parser.parse_args()
+    if args.command == "explain":
+        import json
+        from promptopt.explain import explain
+        if not (args.split and args.task_id and args.methods):
+            parser.error("explain requires --split, --id and --methods")
+        try:
+            report = explain(args.out, args.split, args.task_id, args.methods)
+        except (ValueError, OSError) as exc:
+            parser.error(str(exc))
+        print(json.dumps(report, indent=2))
+        return
+    if args.split or args.task_id is not None or args.methods:
+        parser.error("--split, --id and --methods are only available for explain")
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
     if args.command == "prepare":
         print(prepare())
