@@ -1,0 +1,17 @@
+﻿method,id,change
+random,test-004,lost
+random,test-007,fixed
+random,test-031,fixed
+random,test-061,lost
+random,test-064,fixed
+random,test-066,lost
+random,test-068,fixed
+random,test-076,lost
+random,test-077,lost
+reflective,test-004,lost
+reflective,test-009,lost
+reflective,test-022,lost
+reflective,test-052,lost
+reflective,test-053,fixed
+reflective,test-061,fixed
+reflective,test-083,lost
