@@ -1,4 +1,4 @@
-"""Build the editable defense deck from the saved, audited FormatLab run.
+"""Build the historical 84-task deck in runs/legacy-slides from the saved, audited FormatLab run.
 
 The analysis notes and selected highlights refer specifically to the submitted
 experiment. Revisit their interpretation before publishing an alternative run.
@@ -20,7 +20,7 @@ COLORS = dict(baseline=GRAY, rewrite=BLUE, random=PURPLE, reflective=TEAL, halvi
 LABELS = dict(baseline="Baseline", rewrite="Rewrite", random="Random",
               reflective="Reflective", halving="Halving")
 W, H = 13+1/3, 7.5
-dest = Path("presentation")
+dest = Path("runs/legacy-slides")
 out = Path("results")
 deck = Presentation()
 deck.slide_width, deck.slide_height = inch(W), inch(H)
@@ -321,7 +321,8 @@ def finish():
 if __name__ == "__main__":
     start()
     finish()
-    recording = (dest / "defense_notes.md").read_text(encoding="utf-8")
+    dest.mkdir(parents=True, exist_ok=True)
+    recording = Path("presentation/legacy_notes.md").read_text(encoding="utf-8")
     speech = recording.split("## Вопросы")[0]
     sections = re.split(r"^### \d+\..*\n", speech, flags=re.MULTILINE)[1:]
     if len(sections) != len(deck.slides):
