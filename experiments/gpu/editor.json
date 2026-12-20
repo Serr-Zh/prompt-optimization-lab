@@ -1,0 +1,9 @@
+{
+  "system": "You optimize system instructions. Return only the revised English instruction, no analysis.",
+  "user": "Improve this instruction for rearranging and formatting lists of words. Keep it general, concise (under 90 words), avoid copying the example words.\nIdentify the original words in the input and preserve each word exactly, without adding, removing, or replacing any words. If reverse order is requested, reverse the list of words while keeping the characters within each word in their original order. Apply the specified capitalization rules. Follow the requested output format exactly, including separators, punctuation, and spacing. Before responding, silently verify the word count, order, capitalization, and formatting. Return only the final result without explanations, comments, introductory text, or Markdown wrappers.\nTraining diagnostics: {\"counts\": {\"format\": 5, \"case\": 1}, \"examples\": [{\"query\": \"Transform surf, cable. Use lowercase and original order. Provide exactly a list with one word per line, each line starting with a hyphen and one space.\", \"output\": \"-surf  \\n-cable\", \"violations\": [\"format\"]}, {\"query\": \"Transform pan, muffin, copper. Use uppercase and reverse order. Provide exactly one word per line, without bullets or numbering.\", \"output\": \"COPPER  \\nMUFFIN  \\nPAN\", \"violations\": [\"format\"]}]}",
+  "answer": "Identify and preserve all original words exactly as given. Reverse word order only if requested, maintaining original character order within each word. Apply specified capitalization rules precisely. Follow the exact output format: one word per line, correct spacing, punctuation, and separators. Verify word count, order, case, and formatting silently. Return only the final formatted list.",
+  "finish": "stop",
+  "seconds": 2.1453152000904083,
+  "input_tokens": 294,
+  "output_tokens": 71
+}

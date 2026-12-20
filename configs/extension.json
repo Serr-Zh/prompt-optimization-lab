@@ -1,0 +1,15 @@
+{
+  "id": "formatlab-extension-01",
+  "model": {
+    "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+    "file": "Qwen3-4B-Instruct-2507-Q8_0.gguf",
+    "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+    "bytes": 4280405600,
+    "sha256": "391c1e410fd9f4cf2de2b510273b56a84c19ce18f4fa3bfb3774031dac4ef068",
+    "quant": "Q8_0"
+  },
+  "backend": "llama-cpp-python 0.3.38 / llama.cpp b12651 Vulkan",
+  "target_seed": 1234,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 2026
+}

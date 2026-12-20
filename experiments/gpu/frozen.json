@@ -1,0 +1,215 @@
+{
+  "plan": {
+    "config": {
+      "id": "formatlab-extension-01",
+      "model": {
+        "repo": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "file": "Qwen3-4B-Instruct-2507-Q8_0.gguf",
+        "revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+        "bytes": 4280405600,
+        "sha256": "391c1e410fd9f4cf2de2b510273b56a84c19ce18f4fa3bfb3774031dac4ef068",
+        "quant": "Q8_0"
+      },
+      "backend": "llama-cpp-python 0.3.38 / llama.cpp b12651 Vulkan",
+      "target_seed": 1234,
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 2026
+    },
+    "small": {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "bytes": 1117320736,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "quant": "Q4_K_M"
+    },
+    "decoders": [
+      "plain",
+      "grammar",
+      "copy"
+    ],
+    "baseline": "You are a helpful assistant. Follow the user's instructions carefully.",
+    "bank": {
+      "author": "Identify the original words in the input and preserve each word exactly, without adding, removing, or replacing any words. If reverse order is requested, reverse the list of words while keeping the characters within each word in their original order. Apply the specified capitalization rules. Follow the requested output format exactly, including separators, punctuation, and spacing. Before responding, silently verify the word count, order, capitalization, and formatting. Return only the final result without explanations, comments, introductory text, or Markdown wrappers.",
+      "six": "Identify the original words in the input and preserve each word exactly, without adding, removing, or replacing any words. If reverse order is requested, reverse the list of words while keeping the characters within each word in their original order. Apply the specified capitalization rules. Follow the requested output format exactly, including separators, punctuation, and spacing. Before responding, silently verify the word count, order, capitalization, and formatting. Return only the final result without explanations, comments, introductory text, or Markdown wrappers.\n\nExamples:\nRequest: Here is a list: scarf, ankle, shawl. Write the words in reverse order in uppercase. Return only one line of comma-separated words without spaces.\nAnswer:\nSHAWL,ANKLE,SCARF\n\nRequest: Here is a list: screen, plumage, ringlet. Write the words in reverse order in lowercase. Return only a valid JSON array of strings without a code block.\nAnswer:\n[\"ringlet\", \"plumage\", \"screen\"]\n\nRequest: Here is a list: ringlet, pond, copper. Write the words in reverse order in uppercase. Return only a list with one word per line, each line starting with a hyphen and one space.\nAnswer:\n- COPPER\n- POND\n- RINGLET\n\nRequest: Here is a list: cable, zebra, crow. Write the words in reverse order in lowercase. Return only one word per line, without bullets or numbering.\nAnswer:\ncrow\nzebra\ncable\n\nRequest: Here is a list: crow, trout, plumage. Write the words in reverse order in uppercase. Return only one line of words separated by | without spaces.\nAnswer:\nPLUMAGE|TROUT|CROW\n\nRequest: Here is a list: needle, zebra, ice. Write the words in reverse order in lowercase. Return only one line with each word in square brackets, no spaces or separators.\nAnswer:\n[ice][zebra][needle]",
+      "twelve": "Identify the original words in the input and preserve each word exactly, without adding, removing, or replacing any words. If reverse order is requested, reverse the list of words while keeping the characters within each word in their original order. Apply the specified capitalization rules. Follow the requested output format exactly, including separators, punctuation, and spacing. Before responding, silently verify the word count, order, capitalization, and formatting. Return only the final result without explanations, comments, introductory text, or Markdown wrappers.\n\nExamples:\nRequest: Here is a list: scarf, ankle, shawl. Write the words in reverse order in uppercase. Return only one line of comma-separated words without spaces.\nAnswer:\nSHAWL,ANKLE,SCARF\n\nRequest: Here is a list: screen, plumage, ringlet. Write the words in reverse order in lowercase. Return only a valid JSON array of strings without a code block.\nAnswer:\n[\"ringlet\", \"plumage\", \"screen\"]\n\nRequest: Here is a list: ringlet, pond, copper. Write the words in reverse order in uppercase. Return only a list with one word per line, each line starting with a hyphen and one space.\nAnswer:\n- COPPER\n- POND\n- RINGLET\n\nRequest: Here is a list: cable, zebra, crow. Write the words in reverse order in lowercase. Return only one word per line, without bullets or numbering.\nAnswer:\ncrow\nzebra\ncable\n\nRequest: Here is a list: crow, trout, plumage. Write the words in reverse order in uppercase. Return only one line of words separated by | without spaces.\nAnswer:\nPLUMAGE|TROUT|CROW\n\nRequest: Here is a list: needle, zebra, ice. Write the words in reverse order in lowercase. Return only one line with each word in square brackets, no spaces or separators.\nAnswer:\n[ice][zebra][needle]\n\nRequest: Here is a list: perch, pond. Write the words in original order in lowercase. Return only one line of comma-separated words without spaces.\nAnswer:\nperch,pond\n\nRequest: Here is a list: pond, plumage. Write the words in original order in uppercase. Return only a valid JSON array of strings without a code block.\nAnswer:\n[\"POND\", \"PLUMAGE\"]\n\nRequest: Here is a list: beak, camera. Write the words in original order in lowercase. Return only a list with one word per line, each line starting with a hyphen and one space.\nAnswer:\n- beak\n- camera\n\nRequest: Here is a list: screen, trout. Write the words in original order in uppercase. Return only one word per line, without bullets or numbering.\nAnswer:\nSCREEN\nTROUT\n\nRequest: Here is a list: surf, wolf. Write the words in original order in lowercase. Return only one line of words separated by | without spaces.\nAnswer:\nsurf|wolf\n\nRequest: Here is a list: trout, ice. Write the words in original order in uppercase. Return only one line with each word in square brackets, no spaces or separators.\nAnswer:\n[TROUT][ICE]",
+      "edited": "Identify and preserve all original words exactly as given. Reverse word order only if requested, maintaining original character order within each word. Apply specified capitalization rules precisely. Follow the exact output format: one word per line, correct spacing, punctuation, and separators. Verify word count, order, case, and formatting silently. Return only the final formatted list."
+    },
+    "train_ids": [
+      "ext-train-049",
+      "ext-train-052",
+      "ext-train-061",
+      "ext-train-064",
+      "ext-train-065",
+      "ext-train-068",
+      "ext-train-077",
+      "ext-train-080",
+      "ext-train-081",
+      "ext-train-084",
+      "ext-train-093",
+      "ext-train-096",
+      "ext-train-102",
+      "ext-train-103",
+      "ext-train-106",
+      "ext-train-107",
+      "ext-train-118",
+      "ext-train-119",
+      "ext-train-122",
+      "ext-train-123",
+      "ext-train-134",
+      "ext-train-135",
+      "ext-train-138",
+      "ext-train-139"
+    ],
+    "validation_ids": [
+      "ext-validation-001",
+      "ext-validation-004",
+      "ext-validation-006",
+      "ext-validation-007",
+      "ext-validation-010",
+      "ext-validation-011",
+      "ext-validation-013",
+      "ext-validation-016",
+      "ext-validation-017",
+      "ext-validation-020",
+      "ext-validation-022",
+      "ext-validation-023",
+      "ext-validation-026",
+      "ext-validation-027",
+      "ext-validation-029",
+      "ext-validation-032",
+      "ext-validation-033",
+      "ext-validation-036",
+      "ext-validation-038",
+      "ext-validation-039",
+      "ext-validation-042",
+      "ext-validation-043",
+      "ext-validation-045",
+      "ext-validation-048",
+      "ext-validation-050",
+      "ext-validation-051",
+      "ext-validation-053",
+      "ext-validation-056",
+      "ext-validation-057",
+      "ext-validation-060",
+      "ext-validation-062",
+      "ext-validation-063",
+      "ext-validation-066",
+      "ext-validation-067",
+      "ext-validation-069",
+      "ext-validation-072",
+      "ext-validation-073",
+      "ext-validation-076",
+      "ext-validation-078",
+      "ext-validation-079",
+      "ext-validation-082",
+      "ext-validation-083",
+      "ext-validation-085",
+      "ext-validation-088",
+      "ext-validation-089",
+      "ext-validation-092",
+      "ext-validation-094",
+      "ext-validation-095"
+    ],
+    "selection": {
+      "train": {
+        "author": {
+          "score": {
+            "n": 24,
+            "successes": 19,
+            "tsr": 0.7916666666666666,
+            "ila": 0.9166666666666666,
+            "errors": {
+              "format": 5,
+              "case": 1
+            },
+            "failures": 0,
+            "tokens": 3673,
+            "seconds": 7.5582335004583
+          },
+          "digest": "4d8095ac2c87e65af94c0c229232d61fb77640991cce86cc6804f40449d1b869"
+        },
+        "six": {
+          "score": {
+            "n": 24,
+            "successes": 23,
+            "tsr": 0.9583333333333334,
+            "ila": 0.9861111111111112,
+            "errors": {
+              "sequence": 1
+            },
+            "failures": 0,
+            "tokens": 10874,
+            "seconds": 7.1816000998951495
+          },
+          "digest": "9c5b495354bf75303e744f4a7d8bc91dc7dba1ea1b7f8d2c38ffb3736abbde0f"
+        },
+        "twelve": {
+          "score": {
+            "n": 24,
+            "successes": 24,
+            "tsr": 1.0,
+            "ila": 1.0,
+            "errors": {},
+            "failures": 0,
+            "tokens": 16972,
+            "seconds": 7.239127301611006
+          },
+          "digest": "bda2ef7ac49cba07d7326914edc07a9e070e06a5e329cbb79673dbc9409c6f59"
+        },
+        "edited": {
+          "score": {
+            "n": 24,
+            "successes": 13,
+            "tsr": 0.5416666666666666,
+            "ila": 0.7916666666666666,
+            "errors": {
+              "format": 9,
+              "sequence": 2,
+              "case": 4
+            },
+            "failures": 0,
+            "tokens": 2899,
+            "seconds": 6.661096898838878
+          },
+          "digest": "562f790449a3da74987790aa09467e6c3e085b793a3e1878c98c8a505c4a2c4d"
+        }
+      },
+      "validation": {
+        "twelve": {
+          "score": {
+            "n": 48,
+            "successes": 43,
+            "tsr": 0.8958333333333334,
+            "ila": 0.9652777777777778,
+            "errors": {
+              "sequence": 5
+            },
+            "failures": 0,
+            "tokens": 34160,
+            "seconds": 16.23432209994644
+          },
+          "digest": "6be4fef9416d946a9ebd254f6c2afa2209d67f8775fda1b17d3f80d55668da63"
+        },
+        "six": {
+          "score": {
+            "n": 48,
+            "successes": 41,
+            "tsr": 0.8541666666666666,
+            "ila": 0.9513888888888888,
+            "errors": {
+              "sequence": 7
+            },
+            "failures": 0,
+            "tokens": 21967,
+            "seconds": 15.568665496539325
+          },
+          "digest": "3f426e3de3503751ce1a29da727ec4b3ca6d20a91c9247cba9a14aa9ccadbb85"
+        }
+      }
+    },
+    "editor": "ecf9e8ee52e093418ff103c55a12a60b47a5bd72847b4eb05241b0088685773a",
+    "winner": "twelve"
+  },
+  "sha256": "f57288fc3020fc1da676612bd997cfc1e929fa31de210a54b6164d784df25de7"
+}
