@@ -33,5 +33,7 @@ jobs:
         run: python scripts/check_notebooks.py
       - name: Compare recomputed summaries with the archive
         run: python scripts/check_archive.py
+      - name: Verify expanded FormatLab without model weights
+        run: python scripts/check_extension.py
       - name: Check that archived files are unchanged
         run: git diff --exit-code HEAD -- data/processed results notebooks
