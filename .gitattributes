@@ -5,5 +5,4 @@
 *.py text eol=lf
 *.svg text eol=lf
 *.png binary
-*.pptx binary
 *.pdf binary
